@@ -1,0 +1,19 @@
+display_name: "城市投资数字管控系统招投标商机雷达"
+display_name_en: "Urban Investment Digital Control System Tender Radar"
+short_description: "发现城投集团数字管控平台招投标线索，核验投资与资金管控范围及建设性质"
+description: "查询城投集团、城市建设投资公司与国有资本投资运营公司自建数字管控平台的采购、中标及采购意向公告，覆盖投资管控（投前决策、投中过程、投后评价）、资金与融资计划管控、资产运营管控、工程项目建设管控、经营分析与决策支持、风险预警与内控合规、国资监管数据报送对接、移动端与可视化驾驶舱，含新建、二期迭代、升级改造、信创替换、云化改造、集成实施、数据迁移与运维服务；功能模块、对接系统、部署方式、许可与账号数量以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分管控平台整体建设、模块与专项子系统、集成与数据服务三类；单点财务核算、全面预算、固定资产台账、合同管理、协同办公及通用ERP不自动纳入。不索取融资台账、债务明细与资产权属材料。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $urban-investment-digital-control-system-tender-radar 查找城市投资数字管控系统招投标商机，并依据公告核验投资管控与资金管控模块、资产运营范围、工程项目建设管控、经营分析驾驶舱、对接的国资监管报送接口、部署方式及信创与等保要求。"
+examples_zh:
+  - "查全国近30天城市投资数字管控系统采购公告，先看第1页。"
+  - "核验这份招标是否明确写出投资管控与资金管控模块、资产运营范围、工程项目建设管控、经营分析驾驶舱、对接的国资监管报送接口、部署方式及信创与等保要求。"
+  - "分析近6个月城投集团数字管控平台招投标公告的地区分布，区分平台整体建设、模块与专项子系统、集成与数据服务，说明样本范围与限制。"
+examples_en:
+  - "Find urban investment digital control system procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the investment and funding control modules, asset operation scope, construction project control, analytics dashboards, regulatory reporting interfaces, deployment model, and security compliance requirements."
+  - "Analyze the regional distribution of urban investment digital control platform tenders over the last six months, separating full platforms, module systems and integration services, and state the sample limits."
+interface:
+  display_name: "城市投资数字管控系统招投标商机雷达"
+  short_description: "发现城投集团数字管控平台招投标线索，核验投资与资金管控范围及建设性质"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $urban-investment-digital-control-system-tender-radar 查找并核验城市投资数字管控系统招投标商机。"
